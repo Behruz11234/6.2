@@ -1,6 +1,3 @@
--- 6_OY_2_DARS 
--- 1-VAZIFA:
-
 DROP DATABASE IF EXISTS dars1_talabalar_kurslar;
 CREATE DATABASE dars1_talabalar_kurslar;
 USE dars1_talabalar_kurslar;
@@ -367,26 +364,26 @@ CREATE TABLE kurslar (
 
 -- TEST MA'LUMOTLARI 
 INSERT INTO talabalar (ism, yosh, shahar) VALUES
+('Shaxlo',    22, 'Toshkent'),
 ('Aziz',      19, 'Toshkent'),
-('Shavkat',   22, 'Samarqand'),
-('Dilnoza',   20, 'Xorazm'),
 ('Sardor',    24, 'Toshkent'),
 ('Mohira',    18, 'Buxoro'),
 ('Shoira',    21, 'Samarqand'),
 ('Bekzod',    23, 'Andijon'),
 ('Sevara',    20, 'Xorazm'),
+('Dilnoza',   20, 'Xorazm'),
 ('Jamshid',   25, 'Toshkent'),
 ('Shahzoda',  19, 'Namangan'),
-('Shaxlo',    22, 'Toshkent'),
 ('Gulnoro',   20, 'Samarqand');
+('Shavkat',   22, 'Samarqand'),
 
 INSERT INTO oqituvchilar (ism, shahar) VALUES
-('Rustam',    'Toshkent'),
 ('Sobir',     'Samarqand'),
 ('Roziya',    'Buxoro'),
-('Ravshan',   'Andijon'),
+('Rustam',    'Toshkent'),
 ('Karim',     'Toshkent'),
 ('Robiya',    'Xorazm');
+('Ravshan',   'Andijon'),
 
 INSERT INTO kurslar (kurs_nomi, teacher_id, student_id, baho) VALUES
 ('Matematika', 1, 1, 88),
